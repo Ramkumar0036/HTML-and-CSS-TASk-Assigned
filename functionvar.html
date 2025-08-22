@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>CSS var Function</title>
+<style>
+:root{
+--rx-bg-color: lightblue;
+--rx-text-color: darkblue;
+--rx-padding: 20px;
+--rx-radius: 10px;
+}
+body{
+background-color: var(--rx-bg-color);
+font-family: Arial, sans-serif;
+}
+.box{
+color: var(--rx-text-color);
+background-color: white;
+padding: var(--rx-padding);
+border-radius: var(--rx-radius);
+text-align: center;
+width: 300px;
+margin: 50px auto;
+text-decoration: line-through;
+box-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+}
+.btn{
+background-color: var(--rx-text-color);
+color: white;
+padding: 10px 15px;
+border: none;
+border-radius: var(--rx-radius);
+cursor: pointer;
+}
+.btn:hover{
+background-color: darkred; 
+}
+.box1{
+color: var(--rx-text-color);
+background-color: white;
+padding: var(--rx-padding);
+border-radius: var(--rx-radius);
+text-align: center;
+width: 300px;
+margin: 50px auto;
+box-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+}
+.btn2{
+background-color: var(--rx-text-color);
+color: white;
+padding: 10px 15px;
+border: none;
+border-radius: var(--rx-radius);
+cursor: pointer;
+}
+.btn2:hover{
+background-color: darkgray; 
+}
+</style>
+</head>
+<body>
+<div class="box">
+<h2>CSS var() Function</h2>
+<p>Css var functionipsum dolor sit amet consectetur, adipisicing elit. Quibusdam, corporis? Totam nostrum explicabo commodi. Sunt amet corrupti soluta nemo laudantium vitae quas mollitia voluptatum, error ullam porro deleniti minus voluptates!</p>
+<button class="btn">Function Start</button>
+</div>
+<div class="box1">
+<h2>CSS var() Function()</h2>
+<p>Css var functionipsum dolor sit amet consectetur, adipisicing elit. Quibusdam, corporis? Totam nostrum explicabo commodi. Sunt amet corrupti soluta nemo laudantium vitae quas mollitia voluptatum, error ullam porro deleniti minus voluptates!</p>
+<button class="btn2">Function Start</button>
+</div>
+</body>
+</html>

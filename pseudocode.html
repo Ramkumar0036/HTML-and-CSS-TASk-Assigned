@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<head>
+<title>Pseudo property</title>
+<style>
+p::before {
+content: ">";
+color: darkgreen;
+font-weight: bold;
+}
+
+p::after {
+content: "*";
+color: navy;
+font-weight: bold;
+}
+p::first-line {
+font-size: 18px;
+color: teal;
+text-transform: uppercase;
+text-decoration: overline;
+text-shadow: 2px 2px 4px gray;
+}
+p::first-letter {
+font-size: 28px;
+color: crimson;
+text-transform: uppercase;
+font-weight: bold;
+text-shadow: 3px 2px 2px gold;
+}
+p::selection {
+background: lightblue;
+color: darkred;
+}
+li::marker {
+color: orange;
+font-size: 22px;
+font-weight: bold;
+}
+input::placeholder {
+color: mediumvioletred;
+font-style: italic;
+letter-spacing: 1.5px;
+}
+::file-selector-button {
+background: linear-gradient;
+color: black;
+border: 1px solid red;
+padding: 4px 8px;
+border-radius: 4px;
+cursor: pointer;
+}
+::spelling-error {
+background: lightgreen;
+text-decoration:underline red;
+}
+</style>
+</head>
+<body>
+<h2>Pseudocode Property</h2>
+<p>
+life is short always choose happiness.
+</p>
+<ul>
+<li>First</li>
+<li>Second</li>
+<li>Third</li>
+</ul>
+<br>
+<input type="text" placeholder="Enter your name">
+<br><br>
+<input type="file">
+<br><br>
+</body>
+</html>
